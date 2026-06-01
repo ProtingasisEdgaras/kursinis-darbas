@@ -1,0 +1,4 @@
+type,title,deadline,done
+LowPriorityTask,Bliudus isplaut,,True
+HighPriorityTask,Issiusti kursini darba destytoju ir ikelt i github,2026-06-01 18:00,False
+HighPriorityTask,gauti 10 egzamine,2026-06-02 8:30,False
